@@ -10,9 +10,9 @@
     "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
   },
   "README.md": {
-    "size": 791,
-    "time": 1791961663,
-    "hash": "545a9412891f0f0370a7106fe6a41659afc394aa"
+    "size": 2058,
+    "time": 1796257034,
+    "hash": "c882067473b30e8813b5db52a85d38bb76da4106"
   },
   "assignments/.gitkeep": {
     "size": 0,
@@ -84,10 +84,15 @@
     "time": 1766147351,
     "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
   },
+  "notes/2026秋_JoyeWang_跨专业入门笔记.md": {
+    "size": 1325,
+    "time": 1796257021,
+    "hash": "d7de8c1f2ec463512e8e3308b8657af2526fb746"
+  },
   "readme.toml": {
-    "size": 865,
-    "time": 1773428243,
-    "hash": "512cf5a5b4cfbfb839beea17e95884ef46c0981c"
+    "size": 2093,
+    "time": 1796257034,
+    "hash": "c882067473b30e8813b5db52a85d38bb76da4106"
   },
   "slides/.gitkeep": {
     "size": 0,

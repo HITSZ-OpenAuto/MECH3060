@@ -1,0 +1,102 @@
+{
+  ".github/workflows/trigger-workflow.yml": {
+    "size": 554,
+    "time": 1794022922,
+    "hash": "caac5e4c64c5e9d5e5f01cf7d3c4137690490907"
+  },
+  "LICENSE": {
+    "size": 20844,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "README.md": {
+    "size": 2058,
+    "time": 1796257034,
+    "hash": "c882067473b30e8813b5db52a85d38bb76da4106"
+  },
+  "assignments/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "assignments/2025春答案/2025春第2次作业.docx": {
+    "size": 204876,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第3次作业.docx": {
+    "size": 260204,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第4次作业.docx": {
+    "size": 431437,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第5次作业.docx": {
+    "size": 230760,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025秋题目+答案/2025秋机器人学作业答案合集-冰原沙漠气候.pdf": {
+    "size": 6385476,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第1次作业.docx": {
+    "size": 96628,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第2次作业.docx": {
+    "size": 163798,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第3次作业.docx": {
+    "size": 260507,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第4次作业.docx": {
+    "size": 33875,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "exams/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "exams/2025秋期末考试回忆版-冰原沙漠气候.pdf": {
+    "size": 145990,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "labs/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "notes/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "notes/2026秋_JoyeWang_跨专业入门笔记.md": {
+    "size": 1325,
+    "time": 1796257021,
+    "hash": "d7de8c1f2ec463512e8e3308b8657af2526fb746"
+  },
+  "readme.toml": {
+    "size": 2093,
+    "time": 1796257034,
+    "hash": "c882067473b30e8813b5db52a85d38bb76da4106"
+  },
+  "slides/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  }
+}
