@@ -1,8 +1,6 @@
 # MECH3060 - 机器人学基础
 <!-- TOML-META: repo_type="normal" -->
 
-机器人学基础课程。
-
 ## 授课教师
 
 <!-- TOML-LECTURERS: part="items" -->
