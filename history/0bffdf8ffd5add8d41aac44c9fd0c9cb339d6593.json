@@ -1,0 +1,137 @@
+{
+  ".github/workflows/trigger-workflow.yml": {
+    "size": 554,
+    "time": 1794022922,
+    "hash": "caac5e4c64c5e9d5e5f01cf7d3c4137690490907"
+  },
+  "LICENSE": {
+    "size": 20844,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "README.md": {
+    "size": 2029,
+    "time": 1796702810,
+    "hash": "0bffdf8ffd5add8d41aac44c9fd0c9cb339d6593"
+  },
+  "assignments/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "assignments/2025春答案/2025春第2次作业.docx": {
+    "size": 204876,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第3次作业.docx": {
+    "size": 260204,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第4次作业.docx": {
+    "size": 431437,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025春答案/2025春第5次作业.docx": {
+    "size": 230760,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "assignments/2025秋题目+答案/2025秋机器人学作业答案合集-冰原沙漠气候.pdf": {
+    "size": 6385476,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第1次作业.docx": {
+    "size": 96628,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第2次作业.docx": {
+    "size": 163798,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第3次作业.docx": {
+    "size": 260507,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2025秋题目+答案/第4次作业.docx": {
+    "size": 33875,
+    "time": 1768115038,
+    "hash": "f5e277cb99b3bd191126bf8f71dbf0c3803b446b"
+  },
+  "assignments/2026秋_JoyeWang/2026秋-机器人学基础-第1次作业.docx": {
+    "size": 64407,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "assignments/2026秋_JoyeWang/2026秋-机器人学基础MECH3061F-第2次作业.docx": {
+    "size": 1766760,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "assignments/2026秋_JoyeWang/2026秋-机器人学基础MECH3061F-第3次作业.docx": {
+    "size": 194700,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "assignments/2026秋_JoyeWang/2026秋-机器人学基础MECH3061F-第4次作业.docx": {
+    "size": 197326,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "exams/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "exams/2025秋期末考试回忆版-冰原沙漠气候.pdf": {
+    "size": 145990,
+    "time": 1768114422,
+    "hash": "0f82503e15f612c13b1bea108599745c5c04362b"
+  },
+  "labs/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "notes/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  },
+  "notes/2026秋_JoyeWang/《机器人学基础》知识要点及复习提纲.pdf": {
+    "size": 312350,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "notes/2026秋_JoyeWang/机器人学基础_A4双面.pdf": {
+    "size": 745338,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "notes/2026秋_JoyeWang/机器人学基础_参考学习资料.pdf": {
+    "size": 2292815,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "notes/2026秋_JoyeWang/机器人学基础复习课录音校订稿.docx": {
+    "size": 46804,
+    "time": 1796608085,
+    "hash": "a34eea180456e9ae1951a4659335a0874b4c0820"
+  },
+  "readme.toml": {
+    "size": 2066,
+    "time": 1796702799,
+    "hash": "dab09622065b36091cfd14f89150763473fe5183"
+  },
+  "slides/.gitkeep": {
+    "size": 0,
+    "time": 1766147351,
+    "hash": "a77ba55cc18c5018dfea2e0024e5fd0825e0ce6b"
+  }
+}
