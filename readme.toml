@@ -1,7 +1,7 @@
 course_name = "机器人学基础"
 course_code = "MECH3060"
 repo_type = "normal"
-description = "机器人学基础课程。"
+description = ""
 
 [lecturers]
 
